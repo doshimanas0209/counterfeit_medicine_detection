@@ -1,0 +1,24 @@
+Counterfeit Medicine Detection Results
+
+Model: Convolutional Neural Network (CNN)
+
+Accuracy: 0.84
+
+Classification Report:
+               precision    recall  f1-score   support
+
+        fake       0.74      0.85      0.79       162
+        real       0.91      0.84      0.87       287
+
+    accuracy                           0.84       449
+   macro avg       0.83      0.84      0.83       449
+weighted avg       0.85      0.84      0.84       449
+
+Confusion Matrix:
+[[137  25]
+ [ 47 240]]
+
+Summary:
+The CNN model achieves 84% accuracy in classifying medicines as real or counterfeit. 
+It demonstrates strong precision for real medicines and balanced overall performance, 
+indicating effective generalization on unseen test data.
